@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 06:54:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:57:08 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,38 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>56. Thuggee, Cult or Colonial Invention?</title>
+      <itunes:title>Thuggee, Cult or Colonial Invention?</itunes:title>
+      <itunes:episode>56</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep56</guid>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://chakker-git.github.io/History-Slop/episodes/56-thuggee-cult-or-colonial-invention.mp3" length="27440926" type="audio/mpeg"/>
+      <itunes:duration>3421</itunes:duration>
+      <description><![CDATA[<p>For a century and a half the Thugs were India's secret brotherhood of stranglers who killed travellers for Kali. Anna and Rune follow a gang leader caught by a campfire, a Maratha 'Thug tax', a village land feud that became a battle, William Sleeman's self-made emergency, the approvers who learned what to confess, a law that made membership the crime, seven skulls in Edinburgh and a carpet factory for murderers' sons, then trace how the label became the Criminal Tribes Act.</p><p><a href="https://claude.ai/artifact/JeEtHqrwNhofQWAahjV3JP">Script and sources</a></p>]]></description>
+      <itunes:summary>For a century and a half the Thugs were India's secret brotherhood of stranglers who killed travellers for Kali. Anna and Rune follow a gang leader caught by a campfire, a Maratha 'Thug tax', a village land feud that became a battle, William Sleeman's self-made emergency, the approvers who learned what to confess, a law that made membership the crime, seven skulls in Edinburgh and a carpet factory for murderers' sons, then trace how the label became the Criminal Tribes Act.
+
+Script and sources: https://claude.ai/artifact/JeEtHqrwNhofQWAahjV3JP</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/JeEtHqrwNhofQWAahjV3JP</link>
+    </item>
+    <item>
+      <title>55. The Japanese Pirates Who Were Mostly Chinese</title>
+      <itunes:title>The Japanese Pirates Who Were Mostly Chinese</itunes:title>
+      <itunes:episode>55</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep55</guid>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://chakker-git.github.io/History-Slop/episodes/55-japanese-pirates-mostly-chinese.mp3" length="29823888" type="audio/mpeg"/>
+      <itunes:duration>3717</itunes:duration>
+      <description><![CDATA[<p>In the 1550s "Japanese pirates" ravaged China's richest coast, and a band of about sixty marched to the walls of Nanjing. But by the Ming government's own reckoning most raiders were Chinese. Anna and Rune follow the sea ban, Japanese silver, the smugglers' island of Shuangyu, Zhu Wan's war on "bandits in caps and gowns", the pirate-merchant Wang Zhi, Qi Jiguang's miners and the 1567 opening of the seas, then ask why the label stuck, from bounty hunters to 1930s national heroes to a smashed gravestone in 2005.</p><p><a href="https://claude.ai/artifact/5t4Y94rozsjw6Tcm61DTm1">Script and sources</a></p>]]></description>
+      <itunes:summary>In the 1550s "Japanese pirates" ravaged China's richest coast, and a band of about sixty marched to the walls of Nanjing. But by the Ming government's own reckoning most raiders were Chinese. Anna and Rune follow the sea ban, Japanese silver, the smugglers' island of Shuangyu, Zhu Wan's war on "bandits in caps and gowns", the pirate-merchant Wang Zhi, Qi Jiguang's miners and the 1567 opening of the seas, then ask why the label stuck, from bounty hunters to 1930s national heroes to a smashed gravestone in 2005.
+
+Script and sources: https://claude.ai/artifact/5t4Y94rozsjw6Tcm61DTm1</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/5t4Y94rozsjw6Tcm61DTm1</link>
+    </item>
     <item>
       <title>54. A Town on the March</title>
       <itunes:title>A Town on the March</itunes:title>
