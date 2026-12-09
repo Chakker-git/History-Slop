@@ -5,7 +5,8 @@
     "base_url": "https://chakker-git.github.io/History-Slop/",
     "language": "en",
     "category": "History",
-    "summary": "Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework."
+    "summary": "Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.",
+    "audio_base_url": "https://github.com/Chakker-git/History-Slop/releases/download/audio/"
   },
   "episodes": [
     {

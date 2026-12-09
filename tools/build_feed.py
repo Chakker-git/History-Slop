@@ -36,7 +36,8 @@ def main():
         if not os.path.exists(path):
             missing.append(ep["file"]); continue
         size, secs = os.path.getsize(path), probe_seconds(path)
-        url = base + ep["file"]
+        audio_base = show.get("audio_base_url")
+        url = (audio_base.rstrip("/") + "/" + os.path.basename(ep["file"])) if audio_base else base + ep["file"]
         notes = ep["summary"] + ("\n\nScript and sources: " + ep["script"] if ep.get("script") else "")
         notes_html = f"<p>{escape(ep['summary'])}</p>" + (
             f'<p><a href="{escape(ep["script"])}">Script and sources</a></p>' if ep.get("script") else "")
@@ -59,7 +60,7 @@ def main():
   <div class="body">
     <h2>{html.escape(ep['title'])}</h2>
     <p>{html.escape(ep['summary'])}</p>
-    <audio controls preload="none" src="{html.escape(ep['file'])}"></audio>
+    <audio controls preload="none" src="{html.escape(url)}"></audio>
     <div class="meta">{hms(secs)} · {size / 1e6:.0f} MB · <a href="{html.escape(ep['file'])}" download>MP3</a></div>
   </div>
 </article>""")

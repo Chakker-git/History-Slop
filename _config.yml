@@ -1,0 +1,5 @@
+exclude:
+  - episodes
+  - tools
+  - README.md
+  - .github
