@@ -1,0 +1,39 @@
+name: Upload episode audio to release
+
+on:
+  push:
+    branches: [main]
+    paths: ["episodes/**.mp3", ".github/workflows/audio-release.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audio-release
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ensure release exists
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view audio >/dev/null 2>&1 || \
+            gh release create audio --title "Episode audio" \
+              --notes "MP3 files for the History Slop feed. The feed and web player link here."
+      - name: Upload missing episodes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          existing=$(gh release view audio --json assets --jq '.assets[].name')
+          for f in episodes/*.mp3; do
+            n=$(basename "$f")
+            if ! grep -qx "$n" <<< "$existing"; then
+              echo "Uploading $n"
+              gh release upload audio "$f"
+            fi
+          done
