@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:54:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:29:49 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>57. Robin Hood Tested</title>
+      <itunes:title>Robin Hood Tested</itunes:title>
+      <itunes:episode>57</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep57</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/57-robin-hood-tested.mp3" length="26934835" type="audio/mpeg"/>
+      <itunes:duration>3355</itunes:duration>
+      <description><![CDATA[<p>Eric Hobsbawm's social bandit, the outlaw who robs the rich and is loved by the poor, is one of history's most famous ideas. Anna and Rune put it to the test: a bandit chief haggling with the sultan, Salvatore Giuliano's May Day massacre, Italy's great brigandage, Greek thieves who doubled as Ottoman police, Lampião's captaincy from a priest, China's soldier-bandits, Ned Kelly's republic that never was, and the original Robin Hood, whose name was an outlaw label before it was a man.</p><p><a href="https://claude.ai/artifact/RL36KLpK4DwHeYJoz9vhwD">Script and sources</a></p>]]></description>
+      <itunes:summary>Eric Hobsbawm's social bandit, the outlaw who robs the rich and is loved by the poor, is one of history's most famous ideas. Anna and Rune put it to the test: a bandit chief haggling with the sultan, Salvatore Giuliano's May Day massacre, Italy's great brigandage, Greek thieves who doubled as Ottoman police, Lampião's captaincy from a priest, China's soldier-bandits, Ned Kelly's republic that never was, and the original Robin Hood, whose name was an outlaw label before it was a man.
+
+Script and sources: https://claude.ai/artifact/RL36KLpK4DwHeYJoz9vhwD</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/RL36KLpK4DwHeYJoz9vhwD</link>
+    </item>
     <item>
       <title>56. Thuggee, Cult or Colonial Invention?</title>
       <itunes:title>Thuggee, Cult or Colonial Invention?</itunes:title>
