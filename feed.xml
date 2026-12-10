@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:29:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:00:12 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>58. Rebels with Etiquette</title>
+      <itunes:title>Rebels with Etiquette</itunes:title>
+      <itunes:episode>58</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep58</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/58-rebels-with-etiquette.mp3" length="26836056" type="audio/mpeg"/>
+      <itunes:duration>3344</itunes:duration>
+      <description><![CDATA[<p>Tokugawa Japan saw nearly four thousand peasant uprisings, remembered as bamboo spears and straw-mat banners. Anna and Rune find something stranger: leagues of villages sworn by sacred water, signing in circles to hide their leaders, marching in straw raincoats with farm tools as badges, and petitioning for benevolent rule. From the massacre at Shimabara to a petition box that toppled a lord, a 16,000-strong exodus that asked to be annexed, and a martyr whose cult was founded by the family that executed him.</p><p><a href="https://claude.ai/artifact/G5dvENWiTsaWWDjY1AdvN1">Script and sources</a></p>]]></description>
+      <itunes:summary>Tokugawa Japan saw nearly four thousand peasant uprisings, remembered as bamboo spears and straw-mat banners. Anna and Rune find something stranger: leagues of villages sworn by sacred water, signing in circles to hide their leaders, marching in straw raincoats with farm tools as badges, and petitioning for benevolent rule. From the massacre at Shimabara to a petition box that toppled a lord, a 16,000-strong exodus that asked to be annexed, and a martyr whose cult was founded by the family that executed him.
+
+Script and sources: https://claude.ai/artifact/G5dvENWiTsaWWDjY1AdvN1</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/G5dvENWiTsaWWDjY1AdvN1</link>
+    </item>
     <item>
       <title>57. Robin Hood Tested</title>
       <itunes:title>Robin Hood Tested</itunes:title>
