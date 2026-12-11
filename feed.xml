@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:00:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:13:24 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>59. The Hangman's Touch</title>
+      <itunes:title>The Hangman's Touch</itunes:title>
+      <itunes:episode>59</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep59</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/59-the-hangmans-touch.mp3" length="26945973" type="audio/mpeg"/>
+      <itunes:duration>3360</itunes:duration>
+      <description><![CDATA[<p>In early modern Germany, executioners, skinners and a long list of other workers were "dishonourable", and the stain was catching: a fisherman lost his trade for marrying a skinner's daughter, a guild master was ruined by a joke with a pillory chain, and a midwife let an executioner's wife die rather than enter the house. Anna and Rune follow the contagion through Augsburg's cursed fur coat, Franz Schmidt's quest to restore his family's honour, rich hangmen who sold human fat as medicine, and guilds that defied imperial edicts, then cross to Tokugawa Japan's kawata and hinin, the leather boss Danzaemon, the 1871 edict and the Suiheisha. Ancient taboo, or something the state built?</p><p><a href="https://claude.ai/artifact/JHNju7aDX5ukSh6GnTZFj5">Script and sources</a></p>]]></description>
+      <itunes:summary>In early modern Germany, executioners, skinners and a long list of other workers were "dishonourable", and the stain was catching: a fisherman lost his trade for marrying a skinner's daughter, a guild master was ruined by a joke with a pillory chain, and a midwife let an executioner's wife die rather than enter the house. Anna and Rune follow the contagion through Augsburg's cursed fur coat, Franz Schmidt's quest to restore his family's honour, rich hangmen who sold human fat as medicine, and guilds that defied imperial edicts, then cross to Tokugawa Japan's kawata and hinin, the leather boss Danzaemon, the 1871 edict and the Suiheisha. Ancient taboo, or something the state built?
+
+Script and sources: https://claude.ai/artifact/JHNju7aDX5ukSh6GnTZFj5</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/JHNju7aDX5ukSh6GnTZFj5</link>
+    </item>
     <item>
       <title>58. Rebels with Etiquette</title>
       <itunes:title>Rebels with Etiquette</itunes:title>
