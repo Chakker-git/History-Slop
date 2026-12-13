@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:13:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:05:39 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>60. Stolen by the Steppe</title>
+      <itunes:title>Stolen by the Steppe</itunes:title>
+      <itunes:episode>60</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep60</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/60-stolen-by-the-steppe.mp3" length="27752120" type="audio/mpeg"/>
+      <itunes:duration>3460</itunes:duration>
+      <description><![CDATA[<p>For three centuries Crimean Tatar and Nogai raiders drove captives from Poland-Lithuania, Ukraine and Muscovy through the gate of Perekop to the slave markets of Kefe and on to Istanbul. Two million people, or five? Anna and Rune weigh governors' reports, nobles' sworn losses, Ottoman customs registers and a new statistical reconstruction, follow captives into Crimean fields, galleys and the harem of Süleyman, and trace the ransom business, Muscovy's walls across the steppe, Cossack counter-raids and the politics of memory, before asking whether the raids helped build the states they ravaged.</p><p><a href="https://claude.ai/artifact/7D6My7eBK328Vb6x2Z2paR">Script and sources</a></p>]]></description>
+      <itunes:summary>For three centuries Crimean Tatar and Nogai raiders drove captives from Poland-Lithuania, Ukraine and Muscovy through the gate of Perekop to the slave markets of Kefe and on to Istanbul. Two million people, or five? Anna and Rune weigh governors' reports, nobles' sworn losses, Ottoman customs registers and a new statistical reconstruction, follow captives into Crimean fields, galleys and the harem of Süleyman, and trace the ransom business, Muscovy's walls across the steppe, Cossack counter-raids and the politics of memory, before asking whether the raids helped build the states they ravaged.
+
+Script and sources: https://claude.ai/artifact/7D6My7eBK328Vb6x2Z2paR</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/7D6My7eBK328Vb6x2Z2paR</link>
+    </item>
     <item>
       <title>59. The Hangman's Touch</title>
       <itunes:title>The Hangman's Touch</itunes:title>
