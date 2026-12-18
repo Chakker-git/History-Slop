@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 12:59:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:29:16 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>62. The Coldest Decade</title>
+      <itunes:title>The Coldest Decade</itunes:title>
+      <itunes:episode>62</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep62</guid>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/62-the-coldest-decade.mp3" length="26173844" type="audio/mpeg"/>
+      <itunes:duration>3259</itunes:duration>
+      <description><![CDATA[<p>In the 1690s famine killed perhaps a quarter to a third of Finland, a sixth of Estonia, a seventh of Scotland and one in seventeen of France, in the coldest decade Scotland has known in 750 years. Anna and Rune weigh the late Maunder Minimum and a volcano nobody saw against granaries kept locked until spring, poor laws, war taxes and frozen shipping lanes; follow Scotland's ill years into the Darien disaster and the Union; hear the lash of God's wrath in Finnish courtrooms; and ask why England and the Dutch Republic escaped while the emptiest country suffered worst. The last episode of batch three.</p><p><a href="https://claude.ai/artifact/NNBGAHBUQ5rACGscGQcm2L">Script and sources</a></p>]]></description>
+      <itunes:summary>In the 1690s famine killed perhaps a quarter to a third of Finland, a sixth of Estonia, a seventh of Scotland and one in seventeen of France, in the coldest decade Scotland has known in 750 years. Anna and Rune weigh the late Maunder Minimum and a volcano nobody saw against granaries kept locked until spring, poor laws, war taxes and frozen shipping lanes; follow Scotland's ill years into the Darien disaster and the Union; hear the lash of God's wrath in Finnish courtrooms; and ask why England and the Dutch Republic escaped while the emptiest country suffered worst. The last episode of batch three.
+
+Script and sources: https://claude.ai/artifact/NNBGAHBUQ5rACGscGQcm2L</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/NNBGAHBUQ5rACGscGQcm2L</link>
+    </item>
     <item>
       <title>61. Montaillou on Trial</title>
       <itunes:title>Montaillou on Trial</itunes:title>
