@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:29:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:46:29 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>63. The Holy Greyhound</title>
+      <itunes:title>The Holy Greyhound</itunes:title>
+      <itunes:episode>63</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep63</guid>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/63-the-holy-greyhound.mp3" length="23325056" type="audio/mpeg"/>
+      <itunes:duration>2906</itunes:duration>
+      <description><![CDATA[<p>Around 1250 the Dominican inquisitor Stephen of Bourbon found mothers north of Lyon taking sick children to Saint Guinefort, and learned that the saint was a greyhound, killed by its master after saving a baby from a snake. An old woman led a changeling rite in the wood: babies passed through trees, fauns invoked, candles, the river. Stephen had the dog dug up and burned; the cult lasted until after the First World War. Anna and Rune open a new batch on priests and the people with Jean-Claude Schmitt's famous book and its critics, fairy belief and the good ladies of the night, saints nobody canonised, and the question of who gets to define superstition.</p><p><a href="https://claude.ai/artifact/4gd6YjHexhNBfBBsh5VSB9">Script and sources</a></p>]]></description>
+      <itunes:summary>Around 1250 the Dominican inquisitor Stephen of Bourbon found mothers north of Lyon taking sick children to Saint Guinefort, and learned that the saint was a greyhound, killed by its master after saving a baby from a snake. An old woman led a changeling rite in the wood: babies passed through trees, fauns invoked, candles, the river. Stephen had the dog dug up and burned; the cult lasted until after the First World War. Anna and Rune open a new batch on priests and the people with Jean-Claude Schmitt's famous book and its critics, fairy belief and the good ladies of the night, saints nobody canonised, and the question of who gets to define superstition.
+
+Script and sources: https://claude.ai/artifact/4gd6YjHexhNBfBBsh5VSB9</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/4gd6YjHexhNBfBBsh5VSB9</link>
+    </item>
     <item>
       <title>62. The Coldest Decade</title>
       <itunes:title>The Coldest Decade</itunes:title>
