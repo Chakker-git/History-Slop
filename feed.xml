@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 19:46:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:56:52 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>64. The Bishop and the Kalends</title>
+      <itunes:title>The Bishop and the Kalends</itunes:title>
+      <itunes:episode>64</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep64</guid>
+      <pubDate>Sat, 19 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/64-the-bishop-and-the-kalends.mp3" length="27558424" type="audio/mpeg"/>
+      <itunes:duration>3435</itunes:duration>
+      <description><![CDATA[<p>Caesarius, bishop of Arles from 502 to 542, locked the church doors so his flock couldn't leave before the sermon, and spent forty years preaching against what his own baptised Christians did: men dressed as stags and women at New Year, tables laid overnight for a plentiful year, vows at trees and springs, measured belts sent to soothsayers, scripture amulets sold by clerics, Thursdays kept for Jupiter, toasts to the angels. Anna and Rune ask whether he was fighting surviving paganism or simply everyone else's Christianity, with Klingshirn, Grig, Harmening's copied-lists critique and the long afterlife of his sermons.</p><p><a href="https://claude.ai/artifact/SCiKGJCxvNoXy4ju76GVdL">Script and sources</a></p>]]></description>
+      <itunes:summary>Caesarius, bishop of Arles from 502 to 542, locked the church doors so his flock couldn't leave before the sermon, and spent forty years preaching against what his own baptised Christians did: men dressed as stags and women at New Year, tables laid overnight for a plentiful year, vows at trees and springs, measured belts sent to soothsayers, scripture amulets sold by clerics, Thursdays kept for Jupiter, toasts to the angels. Anna and Rune ask whether he was fighting surviving paganism or simply everyone else's Christianity, with Klingshirn, Grig, Harmening's copied-lists critique and the long afterlife of his sermons.
+
+Script and sources: https://claude.ai/artifact/SCiKGJCxvNoXy4ju76GVdL</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/SCiKGJCxvNoXy4ju76GVdL</link>
+    </item>
     <item>
       <title>63. The Holy Greyhound</title>
       <itunes:title>The Holy Greyhound</itunes:title>
