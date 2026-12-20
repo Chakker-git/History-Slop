@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:56:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:06:29 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>65. Double Faith</title>
+      <itunes:title>Double Faith</itunes:title>
+      <itunes:episode>65</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep65</guid>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/65-double-faith.mp3" length="26121332" type="audio/mpeg"/>
+      <itunes:duration>3721</itunes:duration>
+      <description><![CDATA[<p>Did Russians stay half-pagan for a thousand years, Christian on Sunday and worshipping Perun the rest of the week? Anna and Rune follow 'dvoeverie', double faith, from one angry medieval sermon through Vladimir's idols, the sorcerers of 1071, a Novgorod confessor's awkward questions, fever charms on birchbark, the Stoglav council of 1551 and the 1648 ban on minstrels, chess and fairy tales, to the nineteenth-century folklorists, Soviet historians and modern neo-pagans who built the idea, and the critics who say it was mostly an academic myth.</p><p><a href="https://claude.ai/artifact/YLPyUk5L4g26r3SXoZoGQu">Script and sources</a></p>]]></description>
+      <itunes:summary>Did Russians stay half-pagan for a thousand years, Christian on Sunday and worshipping Perun the rest of the week? Anna and Rune follow 'dvoeverie', double faith, from one angry medieval sermon through Vladimir's idols, the sorcerers of 1071, a Novgorod confessor's awkward questions, fever charms on birchbark, the Stoglav council of 1551 and the 1648 ban on minstrels, chess and fairy tales, to the nineteenth-century folklorists, Soviet historians and modern neo-pagans who built the idea, and the critics who say it was mostly an academic myth.
+
+Script and sources: https://claude.ai/artifact/YLPyUk5L4g26r3SXoZoGQu</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/YLPyUk5L4g26r3SXoZoGQu</link>
+    </item>
     <item>
       <title>64. The Bishop and the Kalends</title>
       <itunes:title>The Bishop and the Kalends</itunes:title>
