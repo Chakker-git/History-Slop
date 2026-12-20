@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:50:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:06:40 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>67. Spengler Goes East</title>
+      <itunes:title>Spengler Goes East</itunes:title>
+      <itunes:episode>67</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep67</guid>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/67-spengler-goes-east.mp3" length="23750521" type="audio/mpeg"/>
+      <itunes:duration>5921</itunes:duration>
+      <description><![CDATA[<p>Special edition, Spengler part II. Episode 50 tested The Decline of the West on Greek, Roman and Western ground; here Anna and Rune take it to the cultures Spengler knew least. India, his 'perfectly ahistoric soul', turns out to have water clocks, dated eras, a rock recording seven centuries of dam repairs and a twelfth-century historian who checked inscriptions and coins. Southeast Asia, his 'moonlight civilization', chose and outbuilt what it borrowed, and holds the oldest dated zeros. And Mexico, the culture 'murdered like a sunflower', was conquered by a Mesoamerican civil war and a pandemic, and never lost its memory. Plus Teotihuacan, three zeros, Lieberman's strange parallels, and how Iqbal, Sukarno and Latin America read Spengler back.</p><p><a href="https://claude.ai/artifact/NTX3CGsHuqnYrGtDT4ZKY2">Script and sources</a></p>]]></description>
+      <itunes:summary>Special edition, Spengler part II. Episode 50 tested The Decline of the West on Greek, Roman and Western ground; here Anna and Rune take it to the cultures Spengler knew least. India, his 'perfectly ahistoric soul', turns out to have water clocks, dated eras, a rock recording seven centuries of dam repairs and a twelfth-century historian who checked inscriptions and coins. Southeast Asia, his 'moonlight civilization', chose and outbuilt what it borrowed, and holds the oldest dated zeros. And Mexico, the culture 'murdered like a sunflower', was conquered by a Mesoamerican civil war and a pandemic, and never lost its memory. Plus Teotihuacan, three zeros, Lieberman's strange parallels, and how Iqbal, Sukarno and Latin America read Spengler back.
+
+Script and sources: https://claude.ai/artifact/NTX3CGsHuqnYrGtDT4ZKY2</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/NTX3CGsHuqnYrGtDT4ZKY2</link>
+    </item>
     <item>
       <title>66. Licentious Cults</title>
       <itunes:title>Licentious Cults</itunes:title>
