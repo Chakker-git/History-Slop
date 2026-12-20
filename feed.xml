@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:49:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:50:04 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>66. Licentious Cults</title>
+      <itunes:title>Licentious Cults</itunes:title>
+      <itunes:episode>66</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep66</guid>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/66-licentious-cults.mp3" length="26782335" type="audio/mpeg"/>
+      <itunes:duration>3816</itunes:duration>
+      <description><![CDATA[<p>Did the Chinese state wage a real war on popular religion? Anna and Rune follow the 'licentious cults' from Di Renjie's 1,700 smashed shrines through gods petitioning for titles, the Ming founder's faceless city gods and temples turned into schools, to Tang Bin clubbing the Wutong, gods of sudden wealth, at Suzhou in 1685, and the sea goddess Mazu promoted to Empress of Heaven. Then 1898, when modernisers turned the old category against nearly every temple in China, and whether the priests-versus-people pattern holds outside Christianity.</p><p><a href="https://claude.ai/artifact/Tupf5cpva8PBzpeHLGqhKT">Script and sources</a></p>]]></description>
+      <itunes:summary>Did the Chinese state wage a real war on popular religion? Anna and Rune follow the 'licentious cults' from Di Renjie's 1,700 smashed shrines through gods petitioning for titles, the Ming founder's faceless city gods and temples turned into schools, to Tang Bin clubbing the Wutong, gods of sudden wealth, at Suzhou in 1685, and the sea goddess Mazu promoted to Empress of Heaven. Then 1898, when modernisers turned the old category against nearly every temple in China, and whether the priests-versus-people pattern holds outside Christianity.
+
+Script and sources: https://claude.ai/artifact/Tupf5cpva8PBzpeHLGqhKT</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/Tupf5cpva8PBzpeHLGqhKT</link>
+    </item>
     <item>
       <title>65. Double Faith</title>
       <itunes:title>Double Faith</itunes:title>
