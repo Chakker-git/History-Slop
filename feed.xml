@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:26:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:10:07 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>69. The Rebbe and the Gaon</title>
+      <itunes:title>The Rebbe and the Gaon</itunes:title>
+      <itunes:episode>69</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep69</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/69-the-rebbe-and-the-gaon.mp3" length="28039088" type="audio/mpeg"/>
+      <itunes:duration>3496</itunes:duration>
+      <description><![CDATA[<p>Priests and the people, part 6: Judaism. In October 1798 the Tsar's secret police interrogate a rabbi accused of recruiting wild young Jews for the French Revolution. The accusation is a forgery, and behind it lies a twenty-six-year war between the Hasidim and the scholars of Vilna. Anna and Rune follow it from the Baal Shem Tov's tax-free house to the Vilna Gaon, who slept two hours a night, turned down an angel and twice shut his door on two men who came to explain. Somersaults, burned books, polished knives, police informers and a Tsar as referee. Was it the scholars against the simple people? No: it was one kind of holiness against another, inside the same elite.</p><p><a href="https://claude.ai/artifact/9YZ3UyeCTrWNW5V6BQHkp7">Script and sources</a></p>]]></description>
+      <itunes:summary>Priests and the people, part 6: Judaism. In October 1798 the Tsar's secret police interrogate a rabbi accused of recruiting wild young Jews for the French Revolution. The accusation is a forgery, and behind it lies a twenty-six-year war between the Hasidim and the scholars of Vilna. Anna and Rune follow it from the Baal Shem Tov's tax-free house to the Vilna Gaon, who slept two hours a night, turned down an angel and twice shut his door on two men who came to explain. Somersaults, burned books, polished knives, police informers and a Tsar as referee. Was it the scholars against the simple people? No: it was one kind of holiness against another, inside the same elite.
+
+Script and sources: https://claude.ai/artifact/9YZ3UyeCTrWNW5V6BQHkp7</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/9YZ3UyeCTrWNW5V6BQHkp7</link>
+    </item>
     <item>
       <title>68. Tombs and the Reformers</title>
       <itunes:title>Tombs and the Reformers</itunes:title>
