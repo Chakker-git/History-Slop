@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:06:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:26:38 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>68. Tombs and the Reformers</title>
+      <itunes:title>Tombs and the Reformers</itunes:title>
+      <itunes:episode>68</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep68</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/68-tombs-and-the-reformers.mp3" length="28268447" type="audio/mpeg"/>
+      <itunes:duration>4029</itunes:duration>
+      <description><![CDATA[<p>Priests and the people, part 5: Islam. Ibn Taymiyya spent his last years in prison for preaching against special journeys to saints' graves, and then Damascus drank the water used to wash his body. Anna and Rune follow the fight over saints' tombs from Mamluk Cairo's City of the Dead and the Ottoman Kadizadeli preachers to Ibn Abd al-Wahhab, the sack of Karbala, Moroccan saints and sultans, Deobandis and Barelvis, the levelling of al-Baqi in 1926 and Timbuktu in 2012. Was it clergy against the people? Mostly the reverse: a minority of reforming scholars against most scholars, Sufis, rulers and believers, and it turned destructive only when the reformers had a state.</p><p><a href="https://claude.ai/artifact/GwQaFYe5qqjoKFxJksAwzQ">Script and sources</a></p>]]></description>
+      <itunes:summary>Priests and the people, part 5: Islam. Ibn Taymiyya spent his last years in prison for preaching against special journeys to saints' graves, and then Damascus drank the water used to wash his body. Anna and Rune follow the fight over saints' tombs from Mamluk Cairo's City of the Dead and the Ottoman Kadizadeli preachers to Ibn Abd al-Wahhab, the sack of Karbala, Moroccan saints and sultans, Deobandis and Barelvis, the levelling of al-Baqi in 1926 and Timbuktu in 2012. Was it clergy against the people? Mostly the reverse: a minority of reforming scholars against most scholars, Sufis, rulers and believers, and it turned destructive only when the reformers had a state.
+
+Script and sources: https://claude.ai/artifact/GwQaFYe5qqjoKFxJksAwzQ</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/GwQaFYe5qqjoKFxJksAwzQ</link>
+    </item>
     <item>
       <title>67. Spengler Goes East</title>
       <itunes:title>Spengler Goes East</itunes:title>
