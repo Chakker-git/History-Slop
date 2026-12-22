@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:10:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:32:07 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>70. The Stolen Ancestors</title>
+      <itunes:title>The Stolen Ancestors</itunes:title>
+      <itunes:episode>70</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep70</guid>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/70-the-stolen-ancestors.mp3" length="26377524" type="audio/mpeg"/>
+      <itunes:duration>3757</itunes:duration>
+      <description><![CDATA[<p>In 1656 a priest in the Andes digs up a village church and finds every grave empty: the villagers have carried their dead back to the caves of their ancestors. Anna and Rune follow the idol hunters of seventeenth-century Peru, from a parish priest who discovered idolatry while his parishioners were suing him, to the only great book in Quechua about the old gods, to the trials where being called an idolater meant you could no longer testify. Were these people rejecting Christianity, or practising it with both hands? Part seven of Priests and the People.</p><p><a href="https://claude.ai/artifact/QJqLV1G4LuJ2JQikt6kjnf">Script and sources</a></p>]]></description>
+      <itunes:summary>In 1656 a priest in the Andes digs up a village church and finds every grave empty: the villagers have carried their dead back to the caves of their ancestors. Anna and Rune follow the idol hunters of seventeenth-century Peru, from a parish priest who discovered idolatry while his parishioners were suing him, to the only great book in Quechua about the old gods, to the trials where being called an idolater meant you could no longer testify. Were these people rejecting Christianity, or practising it with both hands? Part seven of Priests and the People.
+
+Script and sources: https://claude.ai/artifact/QJqLV1G4LuJ2JQikt6kjnf</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/QJqLV1G4LuJ2JQikt6kjnf</link>
+    </item>
     <item>
       <title>69. The Rebbe and the Gaon</title>
       <itunes:title>The Rebbe and the Gaon</itunes:title>
