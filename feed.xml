@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:06:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:03:19 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>72. Did the Reformation Fail?</title>
+      <itunes:title>Did the Reformation Fail?</itunes:title>
+      <itunes:episode>72</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep72</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/72-did-the-reformation-fail.mp3" length="25518060" type="audio/mpeg"/>
+      <itunes:duration>3182</itunes:duration>
+      <description><![CDATA[<p>In 1555 a Saxon villager was asked who had suffered for his sins, and said how should he know, he wasn't there. Luther's church sent inspectors round the villages to see what people believed, and in 1975 a historian read their reports and announced that the Reformation had failed. Anna and Rune, with new voices, test the claim: drunk catechism candidates, a pastor who sold beer out of the parsonage, a Danish bishop doing impressions of the local wise woman, a fireproof portrait of Luther, and a mining town that sang its way through the Counter-Reformation. Part nine of Priests and the People.</p><p><a href="https://claude.ai/artifact/1Y3sajBnGKdSt8tabmu6gu">Script and sources</a></p>]]></description>
+      <itunes:summary>In 1555 a Saxon villager was asked who had suffered for his sins, and said how should he know, he wasn't there. Luther's church sent inspectors round the villages to see what people believed, and in 1975 a historian read their reports and announced that the Reformation had failed. Anna and Rune, with new voices, test the claim: drunk catechism candidates, a pastor who sold beer out of the parsonage, a Danish bishop doing impressions of the local wise woman, a fireproof portrait of Luther, and a mining town that sang its way through the Counter-Reformation. Part nine of Priests and the People.
+
+Script and sources: https://claude.ai/artifact/1Y3sajBnGKdSt8tabmu6gu</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/1Y3sajBnGKdSt8tabmu6gu</link>
+    </item>
     <item>
       <title>71. Evicting the Buddhas</title>
       <itunes:title>Evicting the Buddhas</itunes:title>
