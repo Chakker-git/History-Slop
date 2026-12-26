@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:32:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:06:50 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>71. Evicting the Buddhas</title>
+      <itunes:title>Evicting the Buddhas</itunes:title>
+      <itunes:episode>71</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep71</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/71-evicting-the-buddhas.mp3" length="26273119" type="audio/mpeg"/>
+      <itunes:duration>3274</itunes:duration>
+      <description><![CDATA[<p>In 1868 Japan's new government ordered the gods and the buddhas separated, after about a thousand years of sharing the same shrines, the same priests and often the same body. Anna and Rune follow what happened next: a shrine priest with a grudge and a box of matches, a great temple that resigned in under a month, a city told to merge its temples by tomorrow, villagers who mistook Shinto officials for Christians, and mountain monks who offered their god paper birds and wooden fish. What do you destroy when you only ban the mixture? Part eight of Priests and the People.</p><p><a href="https://claude.ai/artifact/8nsxnRNi69pZQPCSZc9ZMq">Script and sources</a></p>]]></description>
+      <itunes:summary>In 1868 Japan's new government ordered the gods and the buddhas separated, after about a thousand years of sharing the same shrines, the same priests and often the same body. Anna and Rune follow what happened next: a shrine priest with a grudge and a box of matches, a great temple that resigned in under a month, a city told to merge its temples by tomorrow, villagers who mistook Shinto officials for Christians, and mountain monks who offered their god paper birds and wooden fish. What do you destroy when you only ban the mixture? Part eight of Priests and the People.
+
+Script and sources: https://claude.ai/artifact/8nsxnRNi69pZQPCSZc9ZMq</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/8nsxnRNi69pZQPCSZc9ZMq</link>
+    </item>
     <item>
       <title>70. The Stolen Ancestors</title>
       <itunes:title>The Stolen Ancestors</itunes:title>
