@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:49:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:56:41 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>74. The People from Here</title>
+      <itunes:title>The People from Here</itunes:title>
+      <itunes:episode>74</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep74</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/74-the-people-from-here.mp3" length="26644926" type="audio/mpeg"/>
+      <itunes:duration>3322</itunes:duration>
+      <description><![CDATA[<p>In 1931 a Polish census found 707,088 people in the marshes of Polesia whose language was simply "local". Were they the last people in Europe without a nation, or did somebody in Warsaw need them to be? A spoken order from a deputy minister, an anthropologist who could never find the right swamp, a school parade down an empty street, a comedy that got banned, and a border that Stalin drew. Part one of a new series on how nations get made.</p><p><a href="https://claude.ai/artifact/Y8wBNREAcW2g2CSbrTGCxf">Script and sources</a></p>]]></description>
+      <itunes:summary>In 1931 a Polish census found 707,088 people in the marshes of Polesia whose language was simply "local". Were they the last people in Europe without a nation, or did somebody in Warsaw need them to be? A spoken order from a deputy minister, an anthropologist who could never find the right swamp, a school parade down an empty street, a comedy that got banned, and a border that Stalin drew. Part one of a new series on how nations get made.
+
+Script and sources: https://claude.ai/artifact/Y8wBNREAcW2g2CSbrTGCxf</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/Y8wBNREAcW2g2CSbrTGCxf</link>
+    </item>
     <item>
       <title>73. The King and the Thirty-Seven Spirits</title>
       <itunes:title>The King and the Thirty-Seven Spirits</itunes:title>
