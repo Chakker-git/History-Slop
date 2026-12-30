@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:28:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:49:59 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>76. The Village That Wasn't There</title>
+      <itunes:title>The Village That Wasn't There</itunes:title>
+      <itunes:episode>76</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep76</guid>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/76-the-village-that-wasnt-there.mp3" length="26544267" type="audio/mpeg"/>
+      <itunes:duration>3309</itunes:duration>
+      <description><![CDATA[<p>In 1827 a mule driver leads an army of Peruvian villagers against the new republic, in the name of the king of Spain. Everyone calls them the people of Iquicha. There is no Iquicha. Spain's empire broke into fifteen countries, so where did the nations come from? A decree that turned Indians into Peruvians, an army officer called General Chile who didn't exist, a furious letter about eight cows, a newspaper printed on wild pineapple, and three hundred children singing in a square. Part three of the series on how nations get made.</p><p><a href="https://claude.ai/artifact/As8LkmxF2m9Uwng3m6o1Wv">Script and sources</a></p>]]></description>
+      <itunes:summary>In 1827 a mule driver leads an army of Peruvian villagers against the new republic, in the name of the king of Spain. Everyone calls them the people of Iquicha. There is no Iquicha. Spain's empire broke into fifteen countries, so where did the nations come from? A decree that turned Indians into Peruvians, an army officer called General Chile who didn't exist, a furious letter about eight cows, a newspaper printed on wild pineapple, and three hundred children singing in a square. Part three of the series on how nations get made.
+
+Script and sources: https://claude.ai/artifact/As8LkmxF2m9Uwng3m6o1Wv</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/As8LkmxF2m9Uwng3m6o1Wv</link>
+    </item>
     <item>
       <title>75. The King Ran Away</title>
       <itunes:title>The King Ran Away</itunes:title>
