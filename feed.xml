@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:49:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:44:40 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>77. One Vote for Every Cow</title>
+      <itunes:title>One Vote for Every Cow</itunes:title>
+      <itunes:episode>77</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep77</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/77-one-vote-for-every-cow.mp3" length="26537810" type="audio/mpeg"/>
+      <itunes:duration>3309</itunes:duration>
+      <description><![CDATA[<p>Denmark is the country everyone names when you ask for a nation built from below: it lost a war in 1864, and then its farmers built it again with butter, singing and evening classes. So we went and read the contract of the first cooperative dairy. A motto from a souvenir medal, a king who offered Denmark to the Germans, a police chief who would allow the red flag if it had a small white cross on it, a Danish club that kept its minutes in German, and a bullet stopped by a button. Part four of the series on how nations get made.</p><p><a href="https://claude.ai/artifact/DyNmFNZZ42gSrSDLkJyivi">Script and sources</a></p>]]></description>
+      <itunes:summary>Denmark is the country everyone names when you ask for a nation built from below: it lost a war in 1864, and then its farmers built it again with butter, singing and evening classes. So we went and read the contract of the first cooperative dairy. A motto from a souvenir medal, a king who offered Denmark to the Germans, a police chief who would allow the red flag if it had a small white cross on it, a Danish club that kept its minutes in German, and a bullet stopped by a button. Part four of the series on how nations get made.
+
+Script and sources: https://claude.ai/artifact/DyNmFNZZ42gSrSDLkJyivi</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/DyNmFNZZ42gSrSDLkJyivi</link>
+    </item>
     <item>
       <title>76. The Village That Wasn't There</title>
       <itunes:title>The Village That Wasn't There</itunes:title>
