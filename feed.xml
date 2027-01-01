@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:44:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:03:16 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>78. A Hundred and Seventy-Six Yugoslavs</title>
+      <itunes:title>A Hundred and Seventy-Six Yugoslavs</itunes:title>
+      <itunes:episode>78</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep78</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/78-a-hundred-and-seventy-six-yugoslavs.mp3" length="26375658" type="audio/mpeg"/>
+      <itunes:duration>3285</itunes:duration>
+      <description><![CDATA[<p>In 1981, 379,000 people in Croatia told the census that they were Yugoslavs. Twenty years later there were 176. Where did they go? A nation that somebody kept trying to make, and what happened when a million people finally believed it. A word banned by an emperor, geese in the fog, a choir that didn't know the anthem, a dictionary that stops halfway, an argument about vampires, the ugliest poster in Yugoslavia and a red passport. Part five of the series on how nations get made.</p><p><a href="https://claude.ai/artifact/1t1Cdz9xaDuBs9Cq7U4hUQ">Script and sources</a></p>]]></description>
+      <itunes:summary>In 1981, 379,000 people in Croatia told the census that they were Yugoslavs. Twenty years later there were 176. Where did they go? A nation that somebody kept trying to make, and what happened when a million people finally believed it. A word banned by an emperor, geese in the fog, a choir that didn't know the anthem, a dictionary that stops halfway, an argument about vampires, the ugliest poster in Yugoslavia and a red passport. Part five of the series on how nations get made.
+
+Script and sources: https://claude.ai/artifact/1t1Cdz9xaDuBs9Cq7U4hUQ</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/1t1Cdz9xaDuBs9Cq7U4hUQ</link>
+    </item>
     <item>
       <title>77. One Vote for Every Cow</title>
       <itunes:title>One Vote for Every Cow</itunes:title>
