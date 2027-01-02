@@ -6,7 +6,7 @@
     <atom:link href="https://chakker-git.github.io/History-Slop/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:52:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 16:21:35 +0000</lastBuildDate>
     <itunes:author>Anna &amp; Rune</itunes:author>
     <itunes:summary>Hour-long two-host deep dives into contested questions in military, medieval and Asian history, built from real scholarship (including non-English research) and voiced by two synthetic hosts who know exactly what they are and occasionally apologise for their pronunciation. Every episode links its script and sources, so you can check the machine's homework.</itunes:summary>
     <itunes:image href="https://chakker-git.github.io/History-Slop/cover.jpg"/>
@@ -15,6 +15,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>80. The Tea Was Getting Cold</title>
+      <itunes:title>The Tea Was Getting Cold</itunes:title>
+      <itunes:episode>80</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">history-slop-ep80</guid>
+      <pubDate>Sat, 02 Jan 2027 07:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/Chakker-git/History-Slop/releases/download/audio/80-the-tea-was-getting-cold.mp3" length="25386147" type="audio/mpeg"/>
+      <itunes:duration>3164</itunes:duration>
+      <description><![CDATA[<p>If you throw out the emperor, what have you got left? In China, a border, five stripes and no name for the country. Plaits hidden under hats, a diarist who stayed a man of the Qing, a run on horsehair in Peking, a national language with one speaker, a very polite telegram from Mongolia, and a farmer who asked why he should fight so that somebody else could go home. Part seven of the series on how nations get made.</p><p><a href="https://claude.ai/artifact/JTV2ZnbUwN54yjY17HGbPU">Script and sources</a></p>]]></description>
+      <itunes:summary>If you throw out the emperor, what have you got left? In China, a border, five stripes and no name for the country. Plaits hidden under hats, a diarist who stayed a man of the Qing, a run on horsehair in Peking, a national language with one speaker, a very polite telegram from Mongolia, and a farmer who asked why he should fight so that somebody else could go home. Part seven of the series on how nations get made.
+
+Script and sources: https://claude.ai/artifact/JTV2ZnbUwN54yjY17HGbPU</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://claude.ai/artifact/JTV2ZnbUwN54yjY17HGbPU</link>
+    </item>
     <item>
       <title>79. A Baton with a Man in It</title>
       <itunes:title>A Baton with a Man in It</itunes:title>
